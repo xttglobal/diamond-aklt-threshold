@@ -1,6 +1,6 @@
 # Néel order begins at two singlets per bond in the diamond AKLT model
 
-Paper: *Néel order begins at two singlets per bond in the diamond AKLT model* (link to be added).
+Paper: *Néel order begins at two singlets per bond in the diamond AKLT model* ([doi:10.5281/zenodo.24700024](https://doi.org/10.5281/zenodo.24700024)).
 
 Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper and in this repository were produced by AI systems in research directed by the author at XTT.
 

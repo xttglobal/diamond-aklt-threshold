@@ -17,3 +17,14 @@ keywords:
   - "frustration-free states"
   - "staggered moment"
   - "valence-bond states"
+preferred-citation:
+  type: unpublished
+  title: "Néel order begins at two singlets per bond in the diamond AKLT model"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.24700024"
+  url: "https://doi.org/10.5281/zenodo.24700024"
+  year: 2026
