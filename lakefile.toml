@@ -1,0 +1,13 @@
+name = "AKLT"
+version = "1.0.0"
+defaultTargets = ["AKLT"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "81a5d257c8e410db227a6665ed08f64fea08e997"
+
+# The library also contains the `Foundations` spin-representation modules it imports.
+[[lean_lib]]
+name = "AKLT"
+globs = ["AKLT", "Foundations.+"]

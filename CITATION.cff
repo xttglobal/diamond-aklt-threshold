@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "Néel order begins at two singlets per bond in the diamond AKLT model: Lean formalisation"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/diamond-aklt-threshold"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-01
+keywords:
+  - "AKLT model"
+  - "diamond lattice"
+  - "Néel order"
+  - "frustration-free states"
+  - "staggered moment"
+  - "valence-bond states"
